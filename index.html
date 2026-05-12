@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hunger Map Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HungerMap<span>UA</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Головна</a></li>
+            <li><a href="#countries">Рівень голоду</a></li>
+            <li><a href="#rainfall">Опади</a></li>
+            <li><a href="#hazards">Небезпеки</a></li>
+        </ul>
+        <button id="theme-toggle">Змінити тему</button>
+    </nav>
+
+    <main>
+        <!-- Сторінка 1: Головна -->
+        <section id="home" class="page">
+            <h1>Hunger Map: Глобальний моніторинг</h1>
+            <div class="content-flex">
+                <div class="text">
+                    <p><strong>Hunger Map</strong> — це інструмент для відстеження продовольчої безпеки в режимі реального часу.</p>
+                    <p>Проблема голоду є критичною, оскільки вона впливає на здоров'я мільйонів людей, стабільність економік та розвиток майбутніх поколінь. Брак їжі — це не лише питання ресурсів, а й логістики та політики.</p>
+                </div>
+                <div class="image-placeholder">
+                    <img src="scrin.png" style="width: 800px; height: auto;" alt="Hunger Map">
+                </div>
+            </div>
+        </section>
+
+        <!-- Сторінка 2: Країни з високим рівнем голоду -->
+        <section id="countries" class="page">
+            <h2>Країни з високим рівнем голоду</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Материк</th>
+                        <th>Країна</th>
+                        <th>Рівень ризику</th>
+                    </tr>
+                </thead>
+                <tbody id="country-table">
+                    <tr>
+                        <td>Африка</td>
+                        <td>Ефіопія, Сомалі, Південний Судан</td>
+                        <td class="high">Дуже високий</td>
+                    </tr>
+                    <tr>
+                        <td>Азія</td>
+                        <td>Ємен, Афганістан</td>
+                        <td class="high">Надзвичайний</td>
+                    </tr>
+                    <tr>
+                        <td>Південна Америка</td>
+                        <td>Гаїті (Кариби)</td>
+                        <td class="medium">Високий</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="conclusions">
+                <h3>Висновки:</h3>
+                <ul>
+                    <li>Найбільша концентрація проблемних зон — в Африці на південь від Сахари.</li>
+                    <li>Військові конфлікти є основним каталізатором голоду в Азії.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Сторінка 3: Опади та голод -->
+        <section id="rainfall" class="page">
+            <h2>Аналіз: Опади vs Голод</h2>
+            <div class="chart-container">
+                <div class="bar-chart horizontal">
+                    <div class="chart-row">
+                        <div class="bar-label">Опади (низькі)</div>
+                        <div class="bar-wrapper">
+                            <div class="bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="chart-row">
+                        <div class="bar-label">Голод (високий)</div>
+                        <div class="bar-wrapper">
+                            <div class="bar color-2" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="chart-caption">Порівняння рівнів у посушливих регіонах</p>
+            </div>
+            <div class="critical-thinking">
+                <h3>Критичний аналіз</h3>
+                <p>Низькі опади <strong>не завжди</strong> означають голод. Наприклад, <strong>Саудівська Аравія</strong> має дефіцит води, але високий рівень достатку завдяки:</p>
+                <ol>
+                    <li>Сильній економіці</li>
+                    <li>Технологіям опріснення</li>
+                    <li>Розвиненій логістиці</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Сторінка 4: Рослинність та небезпеки -->
+        <section id="hazards" class="page">
+            <h2>Природні небезпеки та рослинність</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Посухи</h3>
+                    <p>Знищують врожаї в Східній Африці.</p>
+                </div>
+                <div class="card">
+                    <h3>Повені</h3>
+                    <p>Руйнують інфраструктуру в Пакистані та Бангладеш.</p>
+                </div>
+                <div class="card">
+                    <h3>Конфлікти</h3>
+                    <p>Блокують постачання зерна та гуманітарної допомоги.</p>
+                </div>
+            </div>
+            <button id="show-stats" class="btn-main">Показати додаткову статистику</button>
+            <div id="stats-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <h3>Статистика 2024-2026</h3>
+                    <p>Понад 250 млн людей стикаються з гострою нестачею їжі через кліматичні зміни.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
